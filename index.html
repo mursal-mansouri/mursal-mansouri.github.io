@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مرسل المنصوري | Mursal Al-Mansouri | Portfolio</title>
+    <meta name="description" content="مرسل محمد المنصوري، طالب نظم المعلومات الإدارية ومطور حلول ويب. أستكشف تقاطع التقنية والأعمال وأبني تجارب رقمية عملية.">
+    <meta name="author" content="مرسل محمد المنصوري">
+    <meta name="robots" content="index, follow">
+    <!-- استبدل النطاق والصورة بعنوانين عامّين صالحين بعد نشر الموقع. -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_YE">
+    <meta property="og:site_name" content="مرسل محمد المنصوري | Portfolio">
+    <meta property="og:title" content="مرسل محمد المنصوري | طالب MIS ومطور ويب">
+    <meta property="og:description" content="بورتفوليو مرسل محمد المنصوري: نظم المعلومات الإدارية، تطوير الويب، والحلول الرقمية للأعمال.">
+    <meta property="og:url" content="https://mursal-mansouri.github.io/">
+    <meta property="og:image" content="https://mursal-mansouri.github.io/profile.jpg">
+    <meta property="og:image:alt" content="الصورة الشخصية لمرسل محمد المنصوري">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="مرسل محمد المنصوري | طالب MIS ومطور ويب">
+    <meta name="twitter:description" content="بورتفوليو مرسل محمد المنصوري: نظم المعلومات الإدارية، تطوير الويب، والحلول الرقمية للأعمال.">
+    <meta name="twitter:image" content="https://mursal-mansouri.github.io/profile.jpg">
+    <!-- Favicon (inline SVG — no extra file needed) -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>">
+    
+    <!-- Fonts: Cairo & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Loader -->
+    <div id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Scroll Progress -->
+    <div id="scroll-progress"></div>
+
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+
+    <!-- Command Palette (Ctrl+K) -->
+    <div id="cmd-palette" class="cmd-palette-overlay">
+        <div class="cmd-palette">
+            <div class="cmd-header">
+                <i class="fas fa-search"></i>
+                <input type="text" id="cmd-input" placeholder="ابحث أو انتقل إلى..." data-i18n="cmd_placeholder">
+            </div>
+            <div id="cmd-results" class="cmd-results"></div>
+        </div>
+    </div>
+
+    <!-- Easter Egg -->
+    <div id="easter-egg">
+        <i class="fas fa-user-secret" style="font-size: 4rem; color: var(--gold-primary);"></i>
+        <div class="matrix-text">SYSTEM ACCESSED</div>
+        <p style="color: var(--text-secondary); margin-top: 20px;">اضغط ESC للخروج</p>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="nav-links">
+                <a href="#home" data-i18n="nav_home" class="active">الرئيسية</a>
+                <a href="#about" data-i18n="nav_about">عني</a>
+                <a href="#skills" data-i18n="nav_skills">المهارات</a>
+                <a href="#learning" data-i18n="nav_learning">أتعلم حالياً</a>
+                <a href="#contact" data-i18n="title_contact">تواصل</a>
+                <a href="#journey" data-i18n="title_journey">رحلتي</a>
+            </div>
+
+            <div class="nav-actions">
+                <button id="theme-btn" title="Toggle Theme"><i class="fas fa-sun"></i></button>
+                <button id="lang-btn" title="Change Language">EN</button>
+                <button id="cmd-btn" title="Command Palette"><i class="fas fa-search"></i><span class="cmd-hint">Ctrl+K</span></button>
+                <button id="mobile-menu-btn" aria-label="Toggle Navigation Menu"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============================================ -->
+    <!-- HERO SECTION — Ashzaeen-inspired immersive   -->
+    <!-- ============================================ -->
+    <section id="home" class="hero">
+        <!-- HUD Corners -->
+        <div class="hud-right desktop-only">
+            <span data-i18n="hud_uptime">الحالة: نشط</span>
+        </div>
+
+        <div class="container hero-content" data-aos="fade-up">
+            <!-- Hero Stage Center Layout -->
+            <div class="hero-stage-grid">
+                <!-- Avatar Container -->
+                <div class="avatar-wrapper">
+                    <div class="lens-glow">
+                        <div class="scanline"></div>
+                        <img src="profile.jpg" alt="Mursal Al-Mansouri Profile Picture" class="avatar" onerror="this.src='https://placehold.co/180x180/161412/c4a050?text=Mursal'">
+                    </div>
+                    <div class="corner-crosshair top-left"></div>
+                    <div class="corner-crosshair bottom-right"></div>
+                </div>
+
+                <!-- Text & Roles Block -->
+                <div class="hero-text-block">
+                    <h1 id="hero-name" class="hero-serif-title">مرسل محمد المنصوري</h1>
+                    <div class="hero-role-badges">
+                        <span>MIS Student</span>
+                        <span class="role-sep">•</span>
+                        <span>Web Developer</span>
+                        <span class="role-sep">•</span>
+                        <span>Digital Solutions</span>
+                    </div>
+                    <p id="hero-desc" class="hero-desc-text">أسعى إلى تطوير مهاراتي في التقنية ونظم المعلومات، وبناء حلول رقمية تجمع بين التقنية واحتياجات الأعمال.</p>
+                    
+                    <div class="hero-btns">
+                        <a href="#skills" class="btn btn-gold"><span data-i18n="btn_explore">استكشف مهاراتي</span> <i class="fas fa-arrow-down"></i></a>
+                        <a href="#contact" class="btn btn-obsidian"><span data-i18n="btn_contact">تواصل معي</span></a>
+                    </div>
+                    <div class="hero-social-links" role="group" aria-label="Social media links">
+                        <a href="#" class="hero-social-link hero-whatsapp" data-tooltip="WhatsApp" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+                        <a href="#" class="hero-social-link hero-github" data-tooltip="GitHub" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+                        <a href="#" class="hero-social-link hero-linkedin" data-tooltip="LinkedIn" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+                        <a href="#" class="hero-social-link hero-email" data-tooltip="Email" aria-label="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Highlights 3-Column Grid -->
+            <div class="hero-highlights-grid">
+                <div class="highlight-box">
+                    <span class="highlight-tag" data-i18n="hl_acad_tag">المستوى الأكاديمي</span>
+                    <span class="highlight-title" data-i18n="hl_acad_val">طالب نظم معلومات إدارية</span>
+                </div>
+                <div class="highlight-box">
+                    <span class="highlight-tag" data-i18n="hl_focus_tag">مجال التركيز</span>
+                    <span class="highlight-title" data-i18n="hl_focus_val">تطوير الويب والحلول الرقمية</span>
+                </div>
+                <div class="highlight-box">
+                    <span class="highlight-tag" data-i18n="hl_project_tag">الجانب التطبيقي</span>
+                    <span class="highlight-title" data-i18n="hl_project_val">التجارة الإلكترونية وتحليل النظم</span>
+                </div>
+            </div>
+
+            <!-- Live Status -->
+            <div class="live-status-bar">
+                <div class="live-status-header">
+                    <div class="hud-dot pulse"></div>
+                    <span class="live-tag" data-i18n="live_status_tag">الحالة الحالية</span>
+                    <span class="live-sep">·</span>
+                    <span class="live-sub" data-i18n="live_status_sub">محدث الآن</span>
+                </div>
+                <div class="live-star">✦</div>
+                <p class="live-status-text" data-i18n="live_status_text">أركز حاليًا على الجمع بين نظم المعلومات الإدارية، تطوير الويب الحديث، والحلول الرقمية للأعمال.</p>
+            </div>
+
+            <!-- Terminal Initializer -->
+            <div class="hero-terminal-line">
+                <div class="terminal-line-border"></div>
+                <span class="terminal-text" data-i18n="hero_terminal">حلول رقمية تربط الأعمال بالتقنية</span>
+                <div class="terminal-line-border"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- ABOUT SECTION                                -->
+    <!-- ============================================ -->
+    <section id="about">
+        <div class="container">
+            <div class="section-header-block" data-aos="fade-up">
+                <div class="section-tag">✦ <span data-i18n="about_badge">نبذة تعريفية</span></div>
+                <h2 class="section-title-serif" data-i18n="title_about">من أنا؟</h2>
+                <div class="section-gold-line"></div>
+            </div>
+
+            <div class="about-single-container" data-aos="fade-up">
+                <div class="about-text-container shimmer-card">
+                    <p id="about-text" class="about-text">طالب في تخصص نظم المعلومات الإدارية (MIS)، مهتم بالتقنية والحلول الرقمية الحديثة...</p>
+                    <div class="about-mini-stats" aria-label="نبذة سريعة">
+                        <div class="about-mini-stat"><strong data-i18n="stat_year_value">السنة الأولى</strong><span data-i18n="stat_learning">في مسار نظم المعلومات والتطوير</span></div>
+                        <div class="about-mini-stat"><strong>عملي</strong><span data-i18n="stat_projects">مشاريع ويب ونظم أعمال</span></div>
+                        <div class="about-mini-stat"><strong>MIS</strong><span data-i18n="stat_mis">تخصص يجمع بين الأعمال والتقنية</span></div>
+                    </div>
+                    <div class="about-highlights-list">
+                        <div class="about-hl-item"><i class="fas fa-check-circle"></i> <span data-i18n="about_hl_1">الربط بين التقنية واستراتيجيات الأعمال</span></div>
+                        <div class="about-hl-item"><i class="fas fa-check-circle"></i> <span data-i18n="about_hl_2">تصميم واجهات وتجارب استخدام متجاوبة وعصرية</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- SKILLS — Knowledge Graph Inspired             -->
+    <!-- ============================================ -->
+    <section id="skills">
+        <div class="container">
+            <div class="section-header-block" data-aos="fade-up">
+                <div class="section-tag">✦ <span data-i18n="title_skills">المهارات</span></div>
+                <h2 class="section-title-serif" data-i18n="title_skills">المهارات</h2>
+                <p class="section-subtext" data-i18n="skills_subtext">استكشف مهاراتي التقنية والإدارية مقسمة حسب التخصص</p>
+                <div class="section-gold-line"></div>
+            </div>
+
+            <!-- View Mode Toggle -->
+            <div class="skills-view-controls" data-aos="fade-up" role="group" aria-label="Skills view">
+                <button class="view-ctrl-btn" data-view="graph" data-i18n="view_graph">Graph</button>
+                <button class="view-ctrl-btn active" data-view="cards" data-i18n="view_cards">Cards</button>
+                <button class="view-ctrl-btn" data-view="list" data-i18n="view_list">List</button>
+            </div>
+
+            <!-- Category Filters -->
+            <div class="skills-controls" id="skills-categories" data-aos="fade-up">
+                <!-- Categories injected via JS -->
+            </div>
+
+            <!-- Graph View -->
+            <div class="skills-view skills-graph-view" id="skills-graph-container" data-aos="fade-up">
+                <canvas id="skills-graph-canvas" role="img" aria-label="Interactive graph of skills"></canvas>
+            </div>
+
+            <!-- Cards View -->
+            <div class="skills-view skills-cards-view active" id="skills-cards-container" data-aos="fade-up">
+                <div class="skills-grid" id="skills-items">
+                    <!-- Skills injected via JS -->
+                </div>
+            </div>
+
+            <!-- List View -->
+            <div class="skills-view skills-list-view" id="skills-list-container" data-aos="fade-up">
+                <div id="skills-list-items">
+                    <!-- List items injected via JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Currently Learning -->
+    <section id="learning">
+        <div class="container">
+            <div class="section-header-block" data-aos="fade-up">
+                <div class="section-tag">✦ <span data-i18n="title_learning">أتعلم حالياً</span></div>
+                <h2 class="section-title-serif" data-i18n="title_learning">أتعلم حالياً</h2>
+                <p class="section-subtext" data-i18n="learning_subtext">موضوعات أركز على تعلمها وتطويرها في هذه الفترة.</p>
+                <div class="section-gold-line"></div>
+            </div>
+            <div class="learning-grid" id="learning-grid"></div>
+        </div>
+    </section>
+
+    <!-- JOURNEY — The Timeline                        -->
+    <!-- ============================================ -->
+    <section id="journey">
+        <div class="container">
+            <div class="section-header-block" data-aos="fade-up">
+                <div class="section-tag">✦ <span data-i18n="title_journey">رحلتي</span></div>
+                <h2 class="section-title-serif" data-i18n="title_journey">رحلتي</h2>
+                <p class="section-subtext" data-i18n="journey_subtext">المحطات الرئيسية في مسيرتي الأكاديمية والتقنية</p>
+                <div class="section-gold-line"></div>
+            </div>
+
+            <div class="journey-cards" id="journey-timeline">
+                <!-- Journey injected via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- CONTACT SECTION                              -->
+    <!-- ============================================ -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-header-block" data-aos="fade-up">
+                <div class="section-tag">✦ <span data-i18n="title_contact">لنتواصل</span></div>
+                <h2 class="section-title-serif" data-i18n="title_contact">لنتواصل</h2>
+                <p class="section-subtext" data-i18n="contact_subtext">جاهز للتواصل ومناقشة المشاريع والفرص المهنية</p>
+                <div class="section-gold-line"></div>
+            </div>
+            <div class="contact-compact-container" data-aos="fade-up">
+                <div class="contact-icons-row" role="group" aria-label="Contact channels">
+                    <a href="#" class="contact-icon-btn social-whatsapp" data-tooltip="WhatsApp" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="#" class="contact-icon-btn social-linkedin" data-tooltip="LinkedIn" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="contact-icon-btn social-github" data-tooltip="GitHub" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="#" class="contact-icon-btn social-email" data-tooltip="Email" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+
+            <div class="footer-social">
+                <a href="#" class="social-whatsapp" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                <a href="#" class="social-linkedin" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="social-github" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" class="social-email" title="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p>&copy; 2026 Mursal Al-Mansouri. <span data-i18n="footer_rights">جميع الحقوق محفوظة</span></p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    
+    <script src="js/config.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
